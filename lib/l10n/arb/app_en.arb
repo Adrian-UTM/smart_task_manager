@@ -1,0 +1,30 @@
+{
+    "@@locale": "en",
+    "counterAppBarTitle": "Counter",
+    "@counterAppBarTitle": {
+        "description": "Text shown in the AppBar of the Counter Page"
+    },
+    "smartTaskManger": "Smart Task Manager",
+    "searchTasks": "Search tasks...",
+    "noTasksYet": "No tasks yet. Add one!",
+    "statusCompleted": "Status: Completed",
+    "statusInProcess": "Status: In Process",
+    "editTask": "Edit Task",
+    "createNewTask": "Create New Task",
+    "taskTitle": "Task Title",
+    "taskTitleHint": "e.g., Finish Flutter assignment",
+    "pleaseEnterATitle": "Please enter a title",
+    "titleMustBeAtLeast3Characters": "Title must be at least 3 characters",
+    "description": "Description",
+    "descriptionHint": "Add details about your task...",
+    "pleaseEnterADescription": "Please enter a description",
+    "updateTask": "Update Task",
+    "createTask": "Create Task",
+    "taskUpdatedSuccessfully": "✅ Task updated successfully!",
+    "taskCreatedSuccessfully": "✅ Task created successfully!",
+    "errorPrefix": "❌ ",
+    "descriptionLabel": "Description:",
+    "statusLabel": "Status:",
+    "completed": "Completed",
+    "inProcess": "In Process"
+}

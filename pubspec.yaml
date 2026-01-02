@@ -15,7 +15,7 @@ dependencies:
   intl: ^0.20.2
 
   # 🔹 Very Good CLI base
-  bloc: ^9.0.1
+  bloc: ^9.2.0
   flutter_bloc: ^9.1.1
 
   # 🔹 Networking y arquitectura limpia
